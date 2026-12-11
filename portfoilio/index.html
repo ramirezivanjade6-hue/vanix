@@ -1,0 +1,529 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ivan Jade Ramirez - Futuristic Developer Portfolio">
+    <meta name="theme-color" content="#090611">
+    <title>Ivan Jade Ramirez | Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Effects -->
+    <div class="background-grid"></div>
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">IJR</span>
+                <span>Vanny<span class="purple">.DEV</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">
+                Let's Talk <span>↗</span>
+            </a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero section" id="home">
+            <div class="container hero-container">
+
+                <div class="hero-content reveal">
+
+                    <div class="availability">
+                        <span class="status-dot"></span>
+                        WELCOME TO MY DIGITAL SPACE
+                    </div>
+
+                    <p class="hero-intro">HELLO, I'M</p>
+
+                    <h1>
+                        Ivan Jade
+                        <span class="gradient-text">Ramirez.</span>
+                    </h1>
+
+                    <h2 class="hero-role">
+                        I'm a <span id="typingText">BSIT Student</span>
+                        <span class="typing-cursor">|</span>
+                    </h2>
+
+                    <p class="hero-description">
+                        Exploring the world of technology, programming,
+                        and creative digital solutions. I turn ideas into
+                        functional and meaningful digital experiences.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            Explore My Work <span>↗</span>
+                        </a>
+
+                        <a href="#about" class="btn btn-outline">
+                            Discover More
+                        </a>
+                    </div>
+
+                    <div class="hero-social">
+                     
+                        <span class="purple">IT STUDENT / DEVELOPER</span>
+                    </div>
+
+                </div>
+
+                <div class="hero-visual reveal">
+
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+
+                    <div class="profile-frame">
+                        <div class="profile-top">
+                            <span>PROFILE_001</span>
+                            <span class="online-indicator">● ONLINE</span>
+                        </div>
+
+                        <div class="profile-image">
+                            <img src="IMAGE/Pic.jpg"
+                                alt="Ivan Jade Ramirez"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                            <div class="image-placeholder">
+                                <span>IJR</span>
+                                <small>ADD YOUR PHOTO</small>
+                            </div>
+                        </div>
+
+                        <div class="profile-bottom">
+                            <div>
+                                <h3>Ivan Jade Ramirez</h3>
+                                <p>Future IT Professional</p>
+                            </div>
+                            <span class="profile-number">#001</span>
+                        </div>
+                    </div>
+
+                    <div class="floating-card card-code">
+                        <span class="float-icon">&lt;/&gt;</span>
+                        <div>
+                            <strong>CODE</strong>
+                            <small>Build something great</small>
+                        </div>
+                    </div>
+
+                    <div class="floating-card card-tech">
+                        <span class="float-icon">✦</span>
+                        <div>
+                            <strong>CREATIVITY</strong>
+                            <small>Ideas into reality</small>
+                        </div>
+                    </div>
+
+                    <div class="hero-decoration">DEVELOPER</div>
+                </div>
+
+            </div>
+
+            <div class="hero-bottom container">
+                <span>SCROLL TO EXPLORE</span>
+                <div class="scroll-line"></div>
+                <span>01 — 07</span>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="section about-section" id="about">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">01 / INTRODUCTION</span>
+                    <h2>Behind The <span class="gradient-text">Code.</span></h2>
+                    <p>Get to know the person behind the projects.</p>
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="about-image-card reveal">
+                        <div class="about-image">
+                            <img src="IMAGE/van.jpg"
+                                alt="Ivan Jade portrait"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="image-placeholder">
+                                <span>IJR</span>
+                                <small>YOUR PORTRAIT</small>
+                            </div>
+                        </div>
+
+                        <div class="image-caption">
+                            <span>THE PERSON BEHIND THE SCREEN</span>
+                            <span>2026</span>
+                        </div>
+                    </div>
+
+                    <div class="about-content reveal">
+                        <span class="small-purple">WHO AM I?</span>
+
+                        <h3>
+                            Learning Today.
+                            <span class="gradient-text">Building Tomorrow.</span>
+                        </h3>
+
+                        <p>
+                            I'm Ivan Jade Ramirez, a Bachelor of Science in
+                            Information Technology student from the
+                            Philippines.
+                        </p>
+
+                        <p>
+                            I am interested in technology, programming,
+                            computer systems, and web development.
+                            I enjoy learning new skills, exploring
+                            creative ideas, and developing projects
+                            that solve real-world problems.
+                        </p>
+
+                        <p>
+                            My goal is to continuously improve my abilities
+                            and become a skilled IT professional in the
+                            future.
+                        </p>
+
+                        <div class="personal-details">
+                            <div>
+                                <span>FULL NAME</span>
+                                <strong>Ivan Jade Ramirez</strong>
+                            </div>
+                            <div>
+                                <span>COURSE</span>
+                                <strong>BS Information Technology</strong>
+                            </div>
+                            <div>
+                                <span>FIELD</span>
+                                <strong>Technology & Development</strong>
+                            </div>
+                            <div>
+                                <span>INTEREST</span>
+                                <strong>Programming & Basketball</strong>
+                            </div>
+                        </div>
+
+                        <a href="#contact" class="text-link">
+                            Get In Touch <span>↗</span>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="section skills-section" id="skills">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">02 / MY EXPERTISE</span>
+                    <h2>Technical <span class="gradient-text">Skills.</span></h2>
+                    <p>Technologies and skills I am learning and developing.</p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">&lt;/&gt;</div>
+                        <span class="skill-number">01</span>
+                        <h3>Web Development</h3>
+                        <p>Creating responsive and interactive websites.</p>
+                        <div class="skill-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">{ }</div>
+                        <span class="skill-number">02</span>
+                        <h3>Programming</h3>
+                        <p>Learning programming logic and application development.</p>
+                        <div class="skill-tags">
+                            <span>Java</span>
+                            <span>OOP</span>
+                            <span>Logic</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">⌘</div>
+                        <span class="skill-number">03</span>
+                        <h3>Computer Systems</h3>
+                        <p>Understanding computer hardware and system maintenance.</p>
+                        <div class="skill-tags">
+                            <span>CSS</span>
+                            <span>Hardware</span>
+                            <span>Troubleshooting</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">◈</div>
+                        <span class="skill-number">04</span>
+                        <h3>Creative Thinking</h3>
+                        <p>Developing ideas and finding solutions to challenges.</p>
+                        <div class="skill-tags">
+                            <span>Problem Solving</span>
+                            <span>Design</span>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="tech-stack reveal">
+                    <span>MY TECHNOLOGY STACK</span>
+                    <div class="tech-list">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Java</span>
+                        <span>VS Code</span>
+                        <span>NetBeans</span>
+                       
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section class="section services-section" id="services">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">03 / WHAT I DO</span>
+                    <h2>My <span class="gradient-text">Services.</span></h2>
+                    <p>Areas where I am developing my professional capabilities.</p>
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service-card reveal">
+                        <span class="service-count">01</span>
+                        <div class="service-icon">◫</div>
+                        <h3>Website Development</h3>
+                        <p>
+                            Building responsive website layouts using
+                            modern web technologies.
+                        </p>
+                        <span class="service-arrow">↗</span>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <span class="service-count">02</span>
+                        <div class="service-icon">⌘</div>
+                        <h3>System Development</h3>
+                        <p>
+                            Creating beginner-level software applications
+                            with programming logic.
+                        </p>
+                        <span class="service-arrow">↗</span>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <span class="service-count">03</span>
+                        <div class="service-icon">⚙</div>
+                        <h3>Computer Servicing</h3>
+                        <p>
+                            Learning hardware installation,
+                            maintenance, and troubleshooting.
+                        </p>
+                        <span class="service-arrow">↗</span>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    
+        <!-- EDUCATION SECTION -->
+        <section class="section education-section" id="education">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">05 / MY JOURNEY</span>
+                    <h2>Education & <span class="gradient-text">Growth.</span></h2>
+                    <p>My academic journey and continuous learning.</p>
+                </div>
+
+                <div class="timeline">
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">CURRENT STUDIES</span>
+                            <h3>Bachelor of Science in Information Technology</h3>
+                            <p>College Education</p>
+                            <span class="timeline-status">CURRENT LEARNING JOURNEY</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">PREVIOUS EDUCATION</span>
+                            <h3>Cogon National High School</h3>
+                            <p>ICT / Senior High School</p>
+                            <span class="timeline-status">ACADEMIC FOUNDATION</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="learning-card reveal">
+                    <div>
+                        <span class="small-purple">ALWAYS IMPROVING</span>
+                        <h3>My journey doesn't stop here.</h3>
+                        <p>
+                            Every project is an opportunity to learn,
+                            experiment, and become better.
+                        </p>
+                    </div>
+                    <div class="learning-symbol">∞</div>
+                </div>
+
+            </div>
+        </section>
+
+     ```html
+<!-- SOCIAL MEDIA CONTACT SECTION -->
+<section class="section contact-section" id="contact">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span class="section-label">06 / CONNECT WITH ME</span>
+            <h2>Let's <span class="gradient-text">Connect.</span></h2>
+            <p>
+                Find me on social media or reach me through email.
+                Feel free to connect!
+            </p>
+        </div>
+
+        <div class="social-contact-wrapper">
+
+            <div class="social-contact-info reveal">
+                <span class="small-purple">GET IN TOUCH</span>
+                <h3>Let's stay connected.</h3>
+                <p>
+                    You can visit my social media profiles
+                    if you want to contact me.
+                </p>
+
+              
+
+            <div class="social-links-grid reveal">
+
+                <a href="https://www.facebook.com/ivan.jade.ramirez"
+                   target="_blank" rel="noopener noreferrer"
+                   class="social-link facebook">
+                    <span class="social-symbol">f</span>
+                    <div>
+                        <small>CONNECT ON</small>
+                        <h3>Facebook</h3>
+                    </div>
+                    <span class="social-arrow">↗</span>
+                </a>
+
+                <a href="https://www.instagram.com/vanyy8881/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="social-link instagram">
+                    <span class="social-symbol">◎</span>
+                    <div>
+                        <small>FOLLOW ME ON</small>
+                        <h3>Instagram</h3>
+                    </div>
+                    <span class="social-arrow">↗</span>
+                </a>
+
+                <a href="https://www.tiktok.com/@ivan.jade08?_r=1&_t=ZS-9C6n2rINU3C"
+                   target="_blank" rel="noopener noreferrer"
+                   class="social-link tiktok">
+                    <span class="social-symbol">♪</span>
+                    <div>
+                        <small>FOLLOW ME ON</small>
+                        <h3>TikTok</h3>
+                    </div>
+                    <span class="social-arrow">↗</span>
+                </a>
+
+            </div>
+        </div>
+    </div>
+</section>
+```
+        <!-- FINAL CTA -->
+        <section class="final-cta">
+            <div class="container reveal">
+                <span class="section-label">THE NEXT CHAPTER</span>
+                <h2>Think. Create. <span class="gradient-text">Innovate.</span></h2>
+                <p>Thanks for exploring my digital portfolio.</p>
+                <a href="#home" class="btn btn-primary">Back To Top ↑</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">IJR</span>
+                <span>Vanny<span class="purple">.DEV</span></span>
+            </a>
+
+            <p>Designed & developed by Ivan Jade Ramirez.</p>
+
+            <span class="copyright">
+                © <span id="currentYear"></span> All Rights Reserved.
+            </span>
+
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop"
+        aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
